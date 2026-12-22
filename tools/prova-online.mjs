@@ -14,7 +14,7 @@ const foto=(p,n)=>p.screenshot({path:path.join(out,n+'.jpg'),type:'jpeg',quality
 
 console.log('Prima visita');
 for(const s of Object.keys(SCHERMI)){const p=await apri(s,'/',{entrato:false,attesa:3500});controlla(await p.locator('.s-gate').count()===1,`${s}: si apre la schermata iniziale`);await foto(p,`${s}-0-ingresso`);
-  await p.locator('.s-gate-langs button').first().click();await p.waitForTimeout(5000);controlla(await p.locator('.s-gate').count()===0,`${s}: si entra nel sito in italiano`);await foto(p,`${s}-1-home`);await chiudi(p)}
+  await p.locator('.s-gate-langs button').first().click();await p.waitForSelector('.s-gate',{state:'detached',timeout:20000}).catch(()=>{});await p.waitForTimeout(2500);controlla(await p.locator('.s-gate').count()===0,`${s}: si entra nel sito in italiano`);await foto(p,`${s}-1-home`);await chiudi(p)}
 {const p=await apri('computer','/',{entrato:false,da:'https://www.google.it/',attesa:3000});controlla(await p.locator('.s-gate').count()===0,'da Google si arriva subito alla pagina');await chiudi(p)}
 
 console.log('\nPagine');let k=2;
