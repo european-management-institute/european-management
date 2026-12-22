@@ -14,6 +14,13 @@ export const ORG={
  '@type':'ProfessionalService','@id':ORIGIN+'/#organization',name:'European Management Institute',legalName:'European Management Institute S.r.l.',alternateName:'EMI',url:ORIGIN+'/',
  logo:{'@type':'ImageObject','@id':ORIGIN+'/#logo',url:ORIGIN+'/logo-emi.png',width:512,height:512},image:ORIGIN+'/og/home-it.jpg',
  vatID:'IT02604960225',taxID:'02604960225',
+ foundingDate:'2020-11-05',email:'direzione@europeanmanagement.eu',slogan:'Business consulting & Public policy',
+ contactPoint:{'@type':'ContactPoint',contactType:'customer service',email:'direzione@europeanmanagement.eu',availableLanguage:['it','en']},
+ areaServed:[{'@type':'Country',name:'Italy'},{'@type':'Place',name:'European Union'}],
+ knowsAbout:['Consulenza strategica','Public policy','Advocacy','Business diplomacy','Citizen satisfaction','Comunicazione integrata','Formazione manageriale','Partenariato pubblico-privato','OSINT','Intelligenza artificiale'],
+ knowsLanguage:['it','en'],
+ sameAs:['https://www.facebook.com/EuropeanManagementInstituteItalia/'],
+ subjectOf:[{'@type':'NewsArticle',headline:"La startup trentina che vuole produrre la cannabis terapeutica di Stato",datePublished:'2022-12-02',publisher:{'@type':'Organization',name:'il Dolomiti'},url:'https://www.ildolomiti.it/economia/2022/la-startup-trentina-che-vuole-produrre-la-cannabis-terapeutica-di-stato-recuperiamo-il-100-dellacqua-utilizzata-puntiamo-al-bando-del-ministero-della-difesa'}],
  address:{'@type':'PostalAddress',streetAddress:"Viale San Francesco d'Assisi 10",postalCode:'38121',addressLocality:'Trento',addressRegion:'TN',addressCountry:'IT'}};
 // chiave pubblica per avvisare Bing e gli altri motori a ogni pubblicazione (indexnow.org): il file /<chiave>.txt la conferma
 export const INDEXNOW='935782dee67b063dd0bf5bd96595da38';

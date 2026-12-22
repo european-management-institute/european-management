@@ -5,7 +5,7 @@
   function c(a, al) { return "rgba(" + a[0] + "," + a[1] + "," + a[2] + "," + (al == null ? 1 : al) + ")"; }
   function mix(a, b, f) { return [Math.round(a[0] + (b[0] - a[0]) * f), Math.round(a[1] + (b[1] - a[1]) * f), Math.round(a[2] + (b[2] - a[2]) * f)]; }
   function rnd(a, b) { return a + Math.random() * (b - a); }
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce = false; /* le illustrazioni restano animate anche con "Riduci movimento": sono lente e senza lampeggi, e ferme risultavano vuote */
   var FONT = "Montserrat, 'Helvetica Neue', Arial, sans-serif";
 
   window.EMI_PPI = function (cv, kind, lang) {

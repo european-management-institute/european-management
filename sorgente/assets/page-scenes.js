@@ -5,7 +5,7 @@
 (function () {
   var SCENES = { "/consulenza-strategica": "strategy", "/digital-public-policy": "table", "/academy": "academy", "/institute": "academy" };
   var ROSE = [243, 194, 178], ROSE2 = [227, 164, 147], BLUE = [123, 156, 196], WHITE = [246, 241, 236];
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce = false; /* le illustrazioni restano animate anche con "Riduci movimento": sono lente e senza lampeggi, e ferme risultavano vuote */
   var cur = null; // {canvas, mark, section, raf, scene, state}
 
   function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
