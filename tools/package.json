@@ -1,0 +1,12 @@
+{
+  "name": "strumenti-sito-emi",
+  "private": true,
+  "type": "module",
+  "description": "Strumenti per generare e controllare il sito europeanmanagement.eu",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "purgecss": "^9.1.0",
+    "terser": "^5.51.4"
+  }
+}

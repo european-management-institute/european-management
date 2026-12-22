@@ -1,49 +1,44 @@
-name: Deploy to GitHub Pages
+name: Pubblica il sito
 
+# Ogni modifica della cartella site/ sul ramo main va online su europeanmanagement.eu
 on:
   push:
     branches: [ main ]
-  workflow_call:
+    paths: [ 'site/**', '.github/workflows/deploy.yml' ]
   workflow_dispatch:
-  repository_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
+
+concurrency:
+  group: pubblicazione
 
 jobs:
-  build-and-deploy:
+  pubblica:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 25
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Prende i file
+        uses: actions/checkout@v5
 
-      - name: Install pnpm
-        run: npm install -g pnpm
+      - name: Controlla i file prima di pubblicare
+        run: node tools/controlla.mjs site
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22.17.1'
-          cache: 'pnpm'
+      - name: Pubblica (ramo gh-pages)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cp -r site "$RUNNER_TEMP/sito"
+          cd "$RUNNER_TEMP/sito"
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Sito pubblicato dalla versione ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+      - name: Aspetta la nuova versione e verifica il sito online
+        run: node tools/verifica-online.mjs site
 
-      - name: Build
-        run: pnpm build && cp dist/index.html dist/404.html
-
-      - name: Add CNAME file
-        run: echo "europeanmanagement.eu" > dist/CNAME
-
-      - name: Verify dist contents
-        run: ls -la ./dist
-
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          force_orphan: true
+      - name: Avvisa i motori di ricerca
+        run: node tools/indexnow.mjs
