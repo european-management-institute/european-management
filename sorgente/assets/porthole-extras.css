@@ -508,3 +508,7 @@ html.emi-home .s-sol{background:linear-gradient(180deg,#e9e7e3 0%,var(--sand) 10
 /* le foto della fascia newsletter si caricano solo quando ci si avvicina */
 .s-nl{content-visibility:auto;contain-intrinsic-size:auto 560px}
 @media (max-width:700px){.s-nl{contain-intrinsic-size:auto 420px}}
+
+/* conferma dopo "Invia": azioni a sinistra, una per riga se manca spazio */
+.s-qc-done .s-qc-actions{flex-wrap:wrap;gap:2px 24px!important}
+.s-qc-done .s-qc-link{text-align:left;white-space:nowrap}
