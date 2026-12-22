@@ -12,7 +12,7 @@ Sito di European Management Institute S.r.l., in italiano e in inglese. È pubbl
 
 ## Pubblicare
 
-Ogni modifica di `site/` sul ramo `main` va online da sola in pochi minuti. Nella scheda **Actions** si vede l'esito: i file vengono controllati prima della pubblicazione, poi il sito viene verificato online pagina per pagina e i motori di ricerca vengono avvisati.
+Ogni modifica di `site/` sul ramo `main` va online da sola in pochi minuti. Nella scheda **Actions** si vede l'esito: i file vengono controllati prima della pubblicazione, poi il sito viene verificato online pagina per pagina e i motori di ricerca vengono avvisati. Alla fine Chrome lo apre come farebbe un visitatore, da computer e da telefono: le schermate e le misure di velocità, accessibilità e SEO restano nella stessa pagina per 30 giorni.
 
 Il file `site/CNAME` collega il dominio: non va tolto.
 

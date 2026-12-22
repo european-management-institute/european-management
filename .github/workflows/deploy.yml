@@ -42,3 +42,32 @@ jobs:
 
       - name: Avvisa i motori di ricerca
         run: node tools/indexnow.mjs
+
+  prova:
+    needs: pubblica
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Prende gli strumenti
+        uses: actions/checkout@v5
+
+      - name: Prepara Chrome
+        run: |
+          mkdir -p "$RUNNER_TEMP/prova" && cd "$RUNNER_TEMP/prova"
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund playwright-core lighthouse
+
+      - name: Prova il sito come un visitatore, da computer e da telefono
+        run: cd "$RUNNER_TEMP/prova" && node "$GITHUB_WORKSPACE/tools/prova-online.mjs" schermate
+
+      - name: Misura velocità, accessibilità e SEO
+        if: always()
+        run: cd "$RUNNER_TEMP/prova" && bash "$GITHUB_WORKSPACE/tools/misura.sh"
+
+      - name: Salva le schermate
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schermate
+          path: ${{ runner.temp }}/prova/schermate
+          retention-days: 30
