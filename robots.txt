@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Assistenti e motori di ricerca basati su intelligenza artificiale: benvenuti (riassunto in /llms.txt)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: MistralAI-User
+Allow: /
+
+Sitemap: https://europeanmanagement.eu/sitemap.xml
