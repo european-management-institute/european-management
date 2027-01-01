@@ -40,6 +40,8 @@ Il file `site/CNAME` collega il dominio: non va tolto.
 EMI_UTENTE=... EMI_PASSWORD=... node tools/area-clienti.mjs <cartella in chiaro> site/area-clienti
 ```
 
+Per aggiornare solo i contenuti si usa lo stesso comando senza login e password: la pagina contiene una chiave pubblica che permette di cifrare ma non di leggere, e gli accessi restano quelli di prima.
+
 Questo repository è pubblico: qui non vanno mai caricati la cartella in chiaro, il login o la password. Cambiando password cambiano anche tutti i file cifrati. Le copie vecchie però restano nella cronologia e si aprono ancora con la password di allora.
 
 ## Versione precedente

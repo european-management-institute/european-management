@@ -84,7 +84,8 @@ a{color:inherit;text-underline-offset:3px}
     return null;
   }
   async function entra(grezza) {
-    const k = await aes(grezza), indice = JSON.parse(td.decode(await apri(k, da64(D.indice), 'indice'))), pronti = new Map(), inCorso = new Map();
+    const privata = await crypto.subtle.importKey('pkcs8', await apri(await aes(grezza), da64(D.privata), 'privata'), { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+    const k = await aes(await crypto.subtle.decrypt('RSA-OAEP', privata, da64(D.busta))), indice = JSON.parse(td.decode(await apri(k, da64(D.indice), 'indice'))), pronti = new Map(), inCorso = new Map();
     const scarica = async n => { const [f, tipo] = indice.file[n]; const r = await fetch('c/' + f); if (!r.ok) throw Error('file ' + r.status); return new Blob([await apri(k, new Uint8Array(await r.arrayBuffer()), n)], { type: tipo }); };
     const app = JSON.parse(await new Response((await scarica('app')).stream().pipeThrough(new DecompressionStream('gzip'))).text());
     window.CASSA = {
@@ -96,7 +97,7 @@ a{color:inherit;text-underline-offset:3px}
     return app;
   }
   function monta(app) {
-    document.getElementById('porta-stile').remove(); const s = document.createElement('style'); s.textContent = app.css; document.head.append(s); document.title = app.titolo; document.body.dataset.vista = 'inizio';
+    document.getElementById('porta-stile').remove(); const s = document.createElement('style'); s.textContent = app.css; document.head.append(s); document.title = app.titolo; document.body.dataset.vista = 'tecnologie';
     document.body.innerHTML = app.html; for (const j of app.js) { const e = document.createElement('script'); e.textContent = j; document.body.append(e); }
   }
   const fermo = matchMedia('(prefers-reduced-motion: reduce)').matches;
