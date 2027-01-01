@@ -4,7 +4,8 @@ import {serve} from './server.mjs'; import {ORIGIN,PAGES,REDIRECTS,ORG,INDEXNOW}
 const require=createRequire(import.meta.url),G=execSync('npm root -g').toString().trim(),{chromium}=require(G+'/playwright'),{minify}=require('terser'),esbuild=require('esbuild'),{PurgeCSS}=require('purgecss'),sharp=require(G+'/sharp');
 const [src,out,ID]=[path.resolve(process.argv[2]||'sorgente'),path.resolve(process.argv[3]||'site'),process.argv[4]||new Date().toISOString().slice(0,10).replace(/-/g,'')];
 const DAY=new Date().toISOString().slice(0,10),A=path.join(out,'assets'),W=(f,t)=>{fs.mkdirSync(path.dirname(path.join(out,f)),{recursive:true});fs.writeFileSync(path.join(out,f),t)},esc=t=>t.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
-fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out,{recursive:true}); fs.cpSync(path.join(src,'assets'),A,{recursive:true});
+// l'area clienti è cifrata e si prepara a parte (tools/area-clienti.mjs): qui resta com'è
+fs.mkdirSync(out,{recursive:true}); for(const e of fs.readdirSync(out)) if(e!=='area-clienti') fs.rmSync(path.join(out,e),{recursive:true,force:true}); fs.cpSync(path.join(src,'assets'),A,{recursive:true});
 
 /* 0. immagini pesanti: misura giusta per schermo grande e telefono */
 const img=async(a,b,w,q)=>sharp(path.join(src,'assets',a)).resize(w).webp({quality:q,alphaQuality:90,effort:6}).toFile(path.join(A,b));

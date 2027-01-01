@@ -32,6 +32,16 @@ Il file `site/CNAME` collega il dominio: non va tolto.
 
 `tools/pagine.mjs` contiene l'elenco delle pagine, i vecchi indirizzi con la pagina a cui portano e i dati dell'azienda letti dai motori di ricerca.
 
+## Area clienti
+
+`/area-clienti/` è una sezione riservata, senza collegamenti dal sito e fuori dai motori di ricerca. I contenuti sono cifrati (AES-256): in `site/area-clienti/` ci sono solo file illeggibili, che si aprono nel browser con login e password. Si preparano con
+
+```sh
+EMI_UTENTE=... EMI_PASSWORD=... node tools/area-clienti.mjs <cartella in chiaro> site/area-clienti
+```
+
+Questo repository è pubblico: qui non vanno mai caricati la cartella in chiaro, il login o la password. Cambiando password cambiano anche tutti i file cifrati. Le copie vecchie però restano nella cronologia e si aprono ancora con la password di allora.
+
 ## Versione precedente
 
 Il sito in linea fino al 22 dicembre 2026 è archiviato in due rami:
