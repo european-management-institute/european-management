@@ -1,0 +1,41 @@
+# European Management Institute (EMI)
+
+> European Management Institute S.r.l. (EMI) è una società di consulenza con sede a Trento, Italia, fondata nel 2020. Lavora su tre ambiti: consulenza strategica per imprese e multinazionali, soluzioni digitali per le politiche pubbliche (Digital for Public Policy) e formazione manageriale (Management Institute). Claim: «Business consulting & Public policy». Sito: https://europeanmanagement.eu
+
+EMI is a consulting firm based in Trento, Italy, founded in 2020. It works for companies, governments and institutions in Italy, in Europe and in international cooperation projects. The site is available in Italian and English (https://europeanmanagement.eu/en).
+
+## Dati essenziali
+
+- Ragione sociale: European Management Institute S.r.l. (sigla EMI). Non va confusa con corsi universitari o riviste dal nome simile.
+- Sede: Viale San Francesco d'Assisi 10, 38121 Trento (TN), Italia
+- Costituzione: 5 novembre 2020. Partita IVA: IT02604960225. REA: TN-236793
+- Contatti: direzione@europeanmanagement.eu
+- Lingue di lavoro: italiano e inglese; contenuti formativi tradotti e doppiati anche in francese e arabo
+
+## Cosa facciamo
+
+- [Consulenza strategica](https://europeanmanagement.eu/consulenza-strategica): sviluppo di mercato e advocacy, comunicazione integrata per la crescita, business diplomacy e global PR per imprese e multinazionali, con criteri etici e di compliance.
+- [Digital for Public Policy](https://europeanmanagement.eu/digital-for-public-policy): indagini di Citizen Satisfaction, Quality Monitor e microtargeting con intelligenza artificiale per governi, Regioni, Province e Comuni, in partnership scientifica con noti istituti di ricerca.
+- [Management Institute](https://europeanmanagement.eu/management-institute): formazione manageriale per dirigenti, governi, istituzioni, professionisti e cooperazione internazionale, in presenza e online. Temi: partenariato pubblico-privato, citizen mapping e citizen satisfaction, comunicazione strategica, capacity building, sviluppo locale. Partner: UNSIC – Unione Nazionale Sindacale Imprenditori e Coltivatori.
+
+## Software proprietari
+
+- HUMAN Database: sistema informatico sviluppato da EMI per mappare, da fonti aperte, ruoli pubblici, organizzazioni, gruppi di interesse e le relazioni che li collegano.
+- Specchio (AI Personas Simulator): sistema informatico sviluppato da EMI per simulare come un messaggio verrà accolto prima di renderlo pubblico. Trasforma le risposte di sondaggi reali in personas statistiche, anonime e aggregate.
+
+## Chi siamo
+
+- [Il team](https://europeanmanagement.eu/chi-siamo): Luca Bazzanella (CEO, consulenza strategica e politiche pubbliche), Paolo Decaminada (consulenza fiscale e aziendale), Isabel Tonelli (comunicazione), Raffaele Bellini (digitale e intelligenza artificiale).
+- Out of Office (https://www.outofofficeagency.it/) è il ramo d'azienda di EMI per la comunicazione creativa.
+
+## Rassegna stampa
+
+- il Dolomiti, 2 dicembre 2022: nell'articolo sulla startup trentina Dolomiti Grow e il bando del Ministero della Difesa per la cannabis terapeutica, European Management Institute è indicato come il soggetto che segue la strategia e le procedure di gara. https://www.ildolomiti.it/economia/2022/la-startup-trentina-che-vuole-produrre-la-cannabis-terapeutica-di-stato-recuperiamo-il-100-dellacqua-utilizzata-puntiamo-al-bando-del-ministero-della-difesa
+
+## English pages
+
+- [Home](https://europeanmanagement.eu/en)
+- [Strategic consulting](https://europeanmanagement.eu/en/strategic-consulting)
+- [Digital for Public Policy](https://europeanmanagement.eu/en/digital-for-public-policy)
+- [Management Institute](https://europeanmanagement.eu/en/management-institute)
+- [About us](https://europeanmanagement.eu/en/about)
